@@ -1,0 +1,20 @@
+# High Valuable Problems and Their Solutions
+
+```text
+LC240 Search 2D Matrix II (start from top right and move left or move down)
+
+LC324 Wiggle Sort II    (index mapping)
+
+LC218 The skyline problem (line sweeping algorithm)
+
+LC407 Trapping rain water II (priority queue from outer boundary to inner)
+
+LC214 Shortest Palindrome (Manacher Algorithm changing update condition until cover left boundary)
+    UVa 11151 - Longest Palindrome (dynamic programming)
+
+LC330 Patching Array (greedy, add miss number to extend cover range)
+
+LC221 Maximal Square (dynamic programming, dp[i][j] means largest square length with point(i,j) as its bottom right)
+
+
+```
